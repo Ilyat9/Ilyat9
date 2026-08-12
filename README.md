@@ -1,5 +1,7 @@
 # Привет, я Илья 👋
 
+> ### 🔎 Ищу позицию LLM / AI / ML Engineer — [Telegram](https://t.me/NeIlyat9) · afrom205@gmail.com
+
 ### LLM / AI Engineer · не просто обучаю модели, а проверяю их — baseline, ablation, разбор ошибок
 
 Студент 3 курса ПМИ МАИ, Москва. Английский — B2 (читаю документацию и статьи, работаю с англоязычными источниками). Последний год строю системы вокруг LLM и NLP:
@@ -7,9 +9,6 @@
 дедупликация и кластеризация текстов, обучаемое ранжирование, детекция перефраза.
 
 Бэкенд — мой инженерный фундамент. Мои ML-решения не остаются в Jupyter-ноутбуках, а доезжают до продакшена в виде масштабируемых API.
-
-**Ищу позицию LLM / AI / ML Engineer** ·
-[Telegram](https://t.me/NeIlyat9) · afrom205@gmail.com
 
 ---
 
@@ -68,7 +67,12 @@ PDF-отчётов в Excel с GUI и drag-and-drop для нетехничес�
 доверительного интервала**, а не подан как достижение. Цена разнообразия тоже
 измерена: like rate на exploration-слотах втрое ниже обычного.
 
-`scikit-learn` `sentence-transformers` `HDBSCAN` `LightGBM` `Ollama` `Telethon` `SQLite` `Docker`
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![sentence-transformers](https://img.shields.io/badge/sentence--transformers-FF6F00?style=flat-square&logo=huggingface&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
@@ -102,7 +106,11 @@ Fine-tuning даёт +24pp F1 — и ломает калибровку град�
 скорер сходства, как sigmoid поверх уже нормализованного выхода модели уничтожил
 разделение классов.
 
-`PyTorch` `sentence-transformers` `PAWS / STS-B` `FastAPI` `trafilatura` `Streamlit` `Docker`
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![sentence-transformers](https://img.shields.io/badge/sentence--transformers-FF6F00?style=flat-square&logo=huggingface&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
@@ -122,7 +130,10 @@ Fine-tuning даёт +24pp F1 — и ломает калибровку град�
 на asyncio, flooding-маршрутизация с дедупликацией, передача файлов и голоса,
 шифрование хранилища Fernet.
 
-`Python` `asyncio` `TCP/UDP mesh` `Fernet` `SQLite` `FastAPI`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![asyncio](https://img.shields.io/badge/asyncio-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **[SBER HACK SPRING 2026](https://github.com/Egor-Pomidor-pdf/SBER_HACK_SPRING_2026)** · март 2026
 Фича «Что поесть» для приложения «Худеем на здоровье»: GigaChat генерирует рацион
@@ -132,7 +143,10 @@ Fine-tuning даёт +24pp F1 — и ломает калибровку град�
 аллергий, consumed-meals tracking, валидация JSON с retry, сырой ответ модели
 сохраняется до парсинга).
 
-`Go 1.25` `gin` `PostgreSQL` `GigaChat API` `Docker`
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![GigaChat](https://img.shields.io/badge/GigaChat_API-21A19A?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 **[RosEltorg](https://github.com/Ilyat9/RosEltorg) — семантический подбор госзакупок** · апрель 2026
 Бэкенд сервиса, сопоставляющего товарную номенклатуру компании с лотами закупок.
@@ -143,7 +157,10 @@ Fine-tuning даёт +24pp F1 — и ломает калибровку град�
 батчевая векторизация всего корпуса лотов на старте; матчинг вынесен
 в `run_in_executor`, чтобы не блокировать event loop.
 
-`sentence-transformers (rubert-tiny2)` `PostgreSQL + pgvector` `FastAPI` `Docker Compose`
+![sentence-transformers](https://img.shields.io/badge/rubert--tiny2-FF6F00?style=flat-square&logo=huggingface&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_+_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
@@ -166,13 +183,59 @@ Fine-tuning даёт +24pp F1 — и ломает калибровку град�
 
 ## 🛠 Стек
 
-| | |
-|---|---|
-| **ML / NLP** | PyTorch · scikit-learn · sentence-transformers (bi/cross-encoders, rubert-tiny2) · pgvector · HDBSCAN · LightGBM · CatBoost · pandas · NumPy · калибровка порогов, ablation, bootstrap-CI, failure analysis |
-| **LLM** | OpenRouter / Gemini / Claude API · Ollama (локальные модели) · prompt engineering · многостадийные агентные пайплайны · ReAct · верификация фактов и evidence · контроль стоимости прогона |
-| **Backend** | Python · FastAPI · asyncio · PostgreSQL / SQLite · SQLAlchemy · Redis · Celery · Pydantic · Alembic |
-| **Infra** | Docker / Compose · GitHub Actions · Prometheus · Grafana · pytest · ruff · uv |
-| **Ещё** | C++ (14/17) · SQL · Playwright / Selenium · TypeScript / Next.js / React / Prisma / Tailwind |
+**ML / NLP**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![sentence-transformers](https://img.shields.io/badge/sentence--transformers-FF6F00?style=flat-square&logo=huggingface&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+`калибровка порогов` `ablation` `bootstrap-CI` `failure analysis` `HDBSCAN`
+
+**LLM**
+
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+`prompt engineering` `многостадийные агентные пайплайны` `ReAct` `верификация фактов` `контроль стоимости прогона`
+
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=flat-square)
+
+**Infra**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![ruff](https://img.shields.io/badge/ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=astral&logoColor=white)
+
+**Ещё**
+
+![C++](https://img.shields.io/badge/C++_14/17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ---
 
