@@ -1,129 +1,216 @@
-## Привет, я Илья 👋
+# Привет, я Илья 👋
 
-> **Backend Developer & AI Builder** · *Не просто изучаю инструменты, а создаю с их помощью продукты*.
+### LLM / AI Engineer · строю системы, у которых есть бейзлайн, ablation и разбор собственных ошибок
 
-Студент ПМИ МАИ, но это не мешает мне запускать рабочие сервисы в продакшн.
-Специализируюсь на быстрой сборке бэкендов и AI-систем, которые решают реальные задачи,
-от автоматизации рутины до API под нагрузку.
+Студент 3 курса ПМИ МАИ, Москва. Последний год строю системы вокруг LLM и NLP:
+многостадийные поисковые пайплайны, семантический поиск и реранжирование,
+дедупликация и кластеризация текстов, обучаемое ранжирование, детекция перефраза.
 
-**Открыт к позициям Junior Backend / AI Developer.** Работаю с новыми API и библиотеками
-быстро: от документации до рабочего кода — за часы, не за дни.
+Бэкенд — не прошлая жизнь, а фундамент: то, что я делаю в ML, **доезжает до
+пользователя**, а не остаётся ноутбуком.
 
----
-
-### 🛠 Мой стек технологий
-
-#### **Frontend & UI**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-#### **Backend & Systems**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-#### **Machine Learning (Infrastructure)**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-* **Languages**: Python,C++ (14/17), SQL (PostgreSQL)
-* **Libraries**: Pandas, NumPy, Scikit-learn, CatBoost
-* **Core:** FastAPI, Asyncio, SQLAlchemy, Pydantic, Alembic (миграции).
-* **Infrastructure:** Docker Compose, GitHub Actions (CI/CD), Prometheus, Grafana, Structlog.
-* **Systems:** POSIX IPC (Named Pipes), Memory Management, CMake/Make.
-* **DevOps & Tools**: Git, Docker, GNU Make, CMake
-
-#### **AI & Automation**
-* **LLM:** Prompt Engineering, ReAct Agent Architecture,LangChain, API (OpenRouter, Claude, Gemini).
-* **Automation:** Selenium/Playwright, Stealth-scraping, Celery + Redis (фоновые задачи).
-* **Data:** NumPy, Scikit-learn, CatBoost (базовая обработка данных).
-
-#### **Frontend & UI**
-* **Tools:** JavaScript (ES6+), HTML5/CSS3, Vite, React, Tailwind.
-
-
-## 🚀 Что я строю
-
-### 🤖 [CogniWeb Agent](https://github.com/Ilyat9/CogniWeb_Agent)
-**Автономный агент, который делает работу парсера вместо человека**
-
-Агент сам открывает браузер, анализирует страницу, принимает решения и собирает данные —
-без хардкода селекторов и без ручного вмешательства. Работает на живых сайтах (HH.ru, маркетплейсы),
-обходит базовые антибот-системы через stealth-режим и эмуляцию поведения пользователя.
-
-Если раньше нужен был человек или хрупкий скрипт — теперь достаточно описать задачу на языке.
-
-`Python` `Playwright` `LLM (OpenRouter)` `ReAct` `Asyncio` `Docker` `GitHub Actions`
+**Ищу позицию LLM / AI / ML Engineer** (Junior, стажировка) ·
+[Telegram](https://t.me/NeIlyat9) · afrom205@gmail.com
 
 ---
 
-### 🏰 [Fortress API](https://github.com/Ilyat9/fortress-api)
-**Production-ready бэкенд: надёжный, наблюдаемый, готовый к нагрузке**
+## 💼 Опыт работы
 
-FastAPI-сервис с PostgreSQL, Redis-кэшированием и Prometheus-метриками.
-Архитектура разделена на слои (Router → Service → Repository), что делает код
-предсказуемым и дешёвым в поддержке. Весь стек поднимается одной командой:
+**Разработчик · консалтинговое агентство (корпоративная разведка, due diligence)**
+`март 2026 — настоящее время` · Москва
 
-```bash
-docker compose up --build
-```
+Разрабатываю внутреннюю OSINT-платформу для проверки контрагентов: на вход домен —
+на выходе структурированный отчёт о компании, владельцах и связях. Продукт под NDA,
+поэтому по классам задач 👇
 
-`FastAPI` `PostgreSQL` `Redis` `Prometheus` `Grafana` `structlog` `Docker Compose`
+**Многостадийный LLM-пайплайн — 13 стадий.**
+Обзорный проход → извлечение сущностей (люди, юрлица, домены, идентификаторы) →
+генерация поисковых запросов → глубокий проход по каждой сущности батчами →
+финальная консолидация: сводит дубликаты из параллельных батчей в одну карточку,
+не теряя факты.
+
+**Prompt engineering как инженерия, а не подбор слов.**
+Промпты вынесены из кода в отдельные версионируемые файлы; убраны хардкод-шаблоны
+и региональные допущения — система работает по любой юрисдикции; введены метки
+уверенности («подтверждено» / «вероятно» / «требует проверки») вместо молчания
+на неоднозначной связи.
+
+**Контроль качества и стоимости.**
+Проверка ссылок и фактов после генерации, автоматический фолбэк на резервную
+модель при отказе основной, лимиты глубины обхода, числа сущностей и токенов —
+стоимость прогона предсказуема и измеряется.
+
+**Инженерия вокруг.**
+Асинхронный оркестратор 50+ проверок (WHOIS, DNS, TLS, архивы, скриншоты,
+разведка инфраструктуры) · 17 интеграций с внешними API с честной обработкой их
+недоступности · взвешенный анализ связей между сайтами по 29 сигналам ·
+HTML-отчёт из 14 секций · Docker-деплой · 72 тестовых модуля, включая
+кросс-браузерные e2e на Playwright.
+
+**Отдельно довёл до пользователей два внутренних инструмента** *(репозитории закрытые)*:
+автономную OSINT-утилиту для аналитиков — веб-интерфейс со стримингом этапов
+анализа и сборкой в `.exe`, чтобы запускалась без Python, — и конвертер
+PDF-отчётов в Excel с GUI и drag-and-drop для нетехнических сотрудников.
 
 ---
 
-### ⚡ [AI Summary](https://github.com/Ilyat9/ai-summary)
-**Готовый SaaS: вставил ссылку — получил саммари**
+## 🧠 ML / NLP проекты
 
-Сервис суммаризации YouTube-видео и веб-страниц через LLM.
-* *Статус: Проект находится на стадии миграции инфраструктуры, код доступен для ознакомления.*
+### 📰 [CityFeed](https://github.com/Ilyat9/cityfeed) — end-to-end ML-система персональной новостной ленты
 
-Асинхронная обработка через Celery + Redis: запрос возвращает task_id мгновенно,
-тяжёлая работа идёт в фоне.
+Собирает город из СМИ и Telegram-пабликов, сливает пересказы в события, группирует
+события в сюжеты и учится на 👍/👎 каждого пользователя. У каждого компонента —
+бейзлайн, воспроизводимый отчёт (`cityfeed eval`) и разбор ошибок.
 
-`FastAPI` `Celery` `Redis` `Gemini API` `React` `Render (PaaS)`
+| Компонент | Решение | Результат |
+|---|---|---|
+| Дедупликация | blocking + обучаемый парный скорер на 9 признаках + complete-linkage guard | F1 **1.000** против 0.967 у TF-IDF-бейзлайна; отдельно показан потолок recall блокинга — 0.884 |
+| Кластеризация | HDBSCAN по скользящему окну 3 дня, сюжеты живут дольше суток | ARI 0.373 — вровень с KMeans, которому подсказали истинное `k` |
+| Ранжирование | бэкофф global → personal, признаки фиксируются в момент показа | NDCG@5 **0.611** против 0.521 у эвристики и 0.390 у случайного порядка |
+| Суммаризация | локальная LLM (Ollama) + программная верификация evidence | провал проверки → ретрай → деградация до экстрактива, который не галлюцинирует по построению |
+
+Метрики сняты на синтетическом корпусе с известной ground truth — это сказано и в
+самом проекте: контур измерений проверяется раньше, чем накопится ручная разметка,
+тот же код без изменений считает метрики на реальных данных. По той же логике
+выигрыш персонализации над global (+0.008) помечен как **лежащий внутри
+доверительного интервала**, а не подан как достижение. Цена разнообразия тоже
+измерена: like rate на exploration-слотах втрое ниже обычного.
+
+`scikit-learn` `sentence-transformers` `HDBSCAN` `LightGBM` `Ollama` `Telethon` `SQLite` `Docker`
 
 ---
 
-## 🛠 Инструментарий
+### 🔍 [Semantic Plagiarism Detector](https://github.com/Ilyat9/semantic-plagiarism-detector) — детекция заимствований и перефраза
 
-**Languages:** Python (основной) · SQL · C++ (системное программирование)
+Веб-сервис: документ (`.docx` / `.pdf` / `.txt`) → поиск источников в интернете →
+вердикт по каждому фрагменту (verbatim / paraphrase / original) → PDF-отчёт.
 
-**Backend & Infra:** FastAPI · PostgreSQL · Redis · Celery · Docker · GitHub Actions
+Двухстадийное сравнение: би-энкодер отсекает нерелевантное, кросс-энкодер
+перепроверяет топ-k. Пороги не подобраны на глаз — откалиброваны на PAWS dev и
+собственном размеченном корпусе (125 пар, включая hard negatives), значения лежат
+в репозитории.
 
-**AI & Automation:** LLM APIs (OpenRouter, Gemini) · Playwright · Prompt Engineering · Web Scraping
+**Ablation, PAWS test (n=2000):**
+
+| Подход | F1 | ROC-AUC | STS-B Spearman |
+|---|---|---|---|
+| TF-IDF + cosine (baseline) | 0.645 | 0.708 | 0.709 |
+| Bi-encoder MiniLM | 0.608 | 0.650 | 0.867 |
+| Bi → Cross-encoder stsb-roberta (zero-shot, дефолт пайплайна) | 0.619 | 0.613 | **0.919** |
+| Bi → Cross-encoder **fine-tuned** (PAWS train, 2 эпохи) | **0.856** | **0.935** | 0.883 |
+
+Fine-tuning даёт +24pp F1 — и ломает калибровку градуированного сходства
+(STS-B Pearson 0.920 → 0.724). Продуктовый вердикт строится на пороге по
+абсолютному значению скора, а не на ранжировании, поэтому в пайплайне по умолчанию
+осталась zero-shot модель: **лучший результат в таблице и правильный выбор для
+задачи здесь не совпадают.**
+
+Семь кейсов failure analysis разобраны письменно: почему оптимальный на PAWS порог
+систематически хуже на естественных текстах, почему retrieval-кросс-энкодер плохой
+скорер сходства, как sigmoid поверх уже нормализованного выхода модели уничтожил
+разделение классов.
+
+`PyTorch` `sentence-transformers` `PAWS / STS-B` `FastAPI` `trafilatura` `Streamlit` `Docker`
+
+---
+
+## 🏆 Хакатоны
+
+Люблю формат «от задачи до работающего прототипа за сутки» — и в каждом хакатоне
+брал на себя часть, где нужны ML/LLM или сложная инженерия.
+
+**«Ритмы продаж» — ВШЭ × Wildberries, Data-интенсив «ML в маркетплейсе»** · январь 2026 · **Топ-10 · участие в одиночку**
+Анализ и прогнозирование динамики продаж: обработка больших массивов данных,
+выявление закономерностей в поведении покупателей.
+
+**[Nuclear IT Hack 2026 — НИЯУ МИФИ](https://github.com/K4rens/geobustards-messenger)** · март 2026
+Децентрализованный mesh-мессенджер, работающий **полностью без интернета**: узлы
+сами строят сеть и передают сообщения, файлы и голосовые звонки напрямую через TCP/UDP.
+С нуля за 30 часов, команда из трёх. Моя зона — **весь сетевой слой**: TCP-транспорт
+на asyncio, flooding-маршрутизация с LRU-дедупликацией, heartbeat с RTT, передача
+файлов чанками по 32 КБ с проверкой SHA-256, голос по UDP с jitter buffer,
+шифрование хранилища Fernet (AES-128-CBC + HMAC).
+
+`Python` `asyncio` `TCP/UDP mesh` `Fernet` `SQLite` `FastAPI`
+
+**[SBER HACK SPRING 2026](https://github.com/Egor-Pomidor-pdf/SBER_HACK_SPRING_2026)** · март 2026
+Фича «Что поесть» для приложения «Худеем на здоровье»: GigaChat генерирует рацион
+под остаток КБЖУ пользователя с учётом уже съеденного, система находит ингредиенты
+в ближайших магазинах Купера и собирает корзину с редиректом на оплату. Моя зона —
+**вся LLM-часть**: GigaChatService, GigaChatClient, PromptBuilder (строгая обработка
+аллергий, consumed-meals tracking, валидация JSON с retry, сырой ответ модели
+сохраняется до парсинга).
+
+`Go 1.25` `gin` `PostgreSQL` `GigaChat API` `Docker`
+
+**[RosEltorg](https://github.com/Ilyat9/RosEltorg) — семантический подбор госзакупок** · апрель 2026
+Бэкенд сервиса, сопоставляющего товарную номенклатуру компании с лотами закупок.
+Всё считается локально, без внешних LLM API. Двухстадийный поиск: **pgvector**
+отбирает топ-20 кандидатов по ANN-индексу (ivfflat, `vector(312)`), **rubert-tiny2**
+пересчитывает косинусную близость и оставляет топ-3 с объяснением `reason`.
+Плюс пред-фильтр по ОКПД2 с откатом на поиск без фильтра, когда кандидатов мало;
+батчевая векторизация всего корпуса лотов на старте; матчинг вынесен
+в `run_in_executor`, чтобы не блокировать event loop.
+
+`sentence-transformers (rubert-tiny2)` `PostgreSQL + pgvector` `FastAPI` `Docker Compose`
+
+---
+
+## 🧱 Инженерная база
+
+До ML я год закрывал бэкенд — и это ровно та часть, без которой ML не доезжает
+до пользователя.
+
+| Проект | Что это |
+|---|---|
+| 🏰 [Fortress API](https://github.com/Ilyat9/Fortress-api) | FastAPI-сервис с полной наблюдаемостью: слои API → Service → Repository, PostgreSQL + Redis, OpenTelemetry + Jaeger, Prometheus + Grafana, structlog, mypy strict в CI. Весь стек — `docker compose up` |
+| 🤖 [CogniWeb Agent](https://github.com/Ilyat9/CogniWeb_Agent) | Автономный веб-агент на ReAct: 11 инструментов, детекция зацикливаний, снимки состояния при сбоях, работа в рамках 16k контекста free-tier модели. Отдельный SELF_REVIEW — где и почему приняты компромиссы |
+| 🛡 [FakeDetect](https://github.com/Ilyat9/FakeDetect) | Детектор контрафакта на маркетплейсах через vision-модели: парсинг WB / Ozon / Яндекс Маркет, батч-обработка, агрегация вердиктов нескольких моделей |
+| ⚡ [AI Summary](https://github.com/Ilyat9/ai-summary) | Суммаризация YouTube-видео и веб-страниц через Gemini: Celery + Redis, запрос отдаёт `task_id` мгновенно, тяжёлое уходит в фон; фронт на React + Vite |
+| 🌳 [SkilLet](https://github.com/Ilyat9/SkilLet) | Фуллстек-платформа обучения по skill-деревьям: Next.js 15 / React 19 / TypeScript strict, Prisma + PostgreSQL, NextAuth (GitHub OAuth), ReactFlow, Feature-Sliced Design |
+| 🕸 [Web Data Extraction](https://github.com/Ilyat9/web-data-extraction-service) | Асинхронный ETL-сервис на asyncio + Playwright: валидация данных перед загрузкой, отчёты Allure, изоляция среды в Docker |
+| 🎬 [MovieScore Aggregator](https://github.com/Ilyat9/moviescore-aggregator) | Telegram-бот на aiogram 3: сводит IMDb и Кинопоиск во взвешенный балл и подсвечивает «спорный контент», когда оценки расходятся больше чем на 1.5 |
+
+---
+
+## 🛠 Стек
+
+| | |
+|---|---|
+| **ML / NLP** | PyTorch · scikit-learn · sentence-transformers (bi/cross-encoders, rubert-tiny2) · pgvector · HDBSCAN · LightGBM · CatBoost · pandas · NumPy · калибровка порогов, ablation, bootstrap-CI, failure analysis |
+| **LLM** | OpenRouter / Gemini / Claude API · Ollama (локальные модели) · prompt engineering · многостадийные агентные пайплайны · ReAct · верификация фактов и evidence · контроль стоимости прогона |
+| **Backend** | Python · FastAPI · asyncio · PostgreSQL / SQLite · SQLAlchemy · Redis · Celery · Pydantic · Alembic |
+| **Infra** | Docker / Compose · GitHub Actions · Prometheus · Grafana · pytest · ruff · uv |
+| **Ещё** | C++ (14/17) · SQL · Playwright / Selenium · TypeScript / Next.js / React / Prisma / Tailwind |
 
 ---
 
 ## ✅ Как я работаю
 
-- **Docker-first:** любой мой проект запускается в одну команду, без "у меня локально работало"
-- **Документация как часть продукта:** README, QUICKSTART, .env.example — не опционально
-- **Быстро разбираюсь в новом:** от незнакомой библиотеки до рабочего прототипа — за один день
-- **Понимаю бизнес-контекст:** знаю разницу между "сделать красиво" и "сделать к дедлайну"
+- **Число важнее демо.** У каждого ML-компонента есть бейзлайн, ablation и
+  доверительный интервал. Если выигрыш лежит внутри шума — я так и пишу, а не
+  выношу его в заголовок.
+- **Ошибки разбираю письменно.** В ML-проектах есть failure analysis: кейс,
+  причина, что сделано, что осталось. Это быстрее возвращает к работе, чем память.
+- **Docker-first.** Проект поднимается одной командой — без «у меня локально
+  работало».
+- **Быстро вхожу в новое.** От незнакомой библиотеки до рабочего прототипа — за день.
 
 ---
 
+## 🙋 Коротко обо мне
 
-### 🔍 Обо мне:
-* **🌐 Английский:** Уровень **B1**. Спокойно читаю техническую документацию, использую англоязычные ресурсы для решения задач и постоянно совершенствую язык.
-* **🚀 Цель:** Стажировка в сильной инженерной команде, где смогу вырасти до Fullstack-разработчика под руководством менторов.
+- **Образование:** МАИ, 3 курс, «Прикладная математика и информатика»
+- **Английский:** B2 — читаю документацию и статьи, работаю с англоязычными источниками
+- **Цель:** команда, где ML доезжает до пользователей, а решения проверяются числами
 
 ---
 
-![Stats](https://github-readme-stats-one-bice.vercel.app/api?username=Ilyat9&show_icons=true&theme=radical)
-
-![Langs](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Ilyat9&layout=compact&theme=radical)
-
+[![Stats](https://github-readme-stats-one-bice.vercel.app/api?username=Ilyat9&show_icons=true&theme=radical)](https://github.com/Ilyat9)
+[![Langs](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Ilyat9&layout=compact&theme=radical)](https://github.com/Ilyat9)
 
 ## 📫 Контакты
 
-**Telegram:** [@NeIlyat9](https://t.me/NeIlyat9)
-**Email:** afrom205@gmail.com
+**Telegram:** [@NeIlyat9](https://t.me/NeIlyat9) · **Email:** afrom205@gmail.com
 
 > *Если у вас есть задача — напишите. Разберёмся.*
