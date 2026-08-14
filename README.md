@@ -114,6 +114,49 @@ Fine-tuning даёт +24pp F1 — и ломает калибровку град�
 
 ---
 
+### 🧬 [mutagen-cli](https://github.com/Ilyat9/mutagen-cli) — LLM-driven mutation testing для pytest
+
+CLI (`pip install mutagen-cli`), который отвечает на вопрос «тесты зелёные, но
+значат ли они хоть что-нибудь?». Подсаживает в изменённый код правдоподобные
+баги — off-by-one, забытую инвалидацию кэша, перепутанные аргументы,
+инвертированные условия — и перезапускает тестовый сьют; выживший мутант
+репортится как конкретный сценарий отказа, а не абстрактный процент покрытия.
+В отличие от классического mutation testing со случайной перестановкой
+операторов, мутации пишет LLM, которая прочитала и саму функцию, и покрывающие
+её тесты — целится в слепые пятна, а не перебирает наугад. Работает diff-based
+без единой правки исходников целевого репозитория: сравнивает рабочее дерево
+с дефолтной веткой, мутирует только изменённые функции и гоняет только те
+тесты, которые их реально покрывают.
+
+Проверено не на фикстурах, а на пяти реальных проектах с уже зелёными тестами —
+три собственных и два независимых чужих:
+
+| Проект | Скоуп | Mutation score |
+|---|---|---:|
+| semantic-plagiarism-detector | `core/` (33 функции) | **21%** (5/24 killed) |
+| cityfeed | `rank/` / `dedup/` | **20%** / **24%** |
+| CogniWeb_Agent | `agent/`, `infrastructure/`, `utils/` | 12% / 5% / 4% |
+| parse (чужой репозиторий, 1.8k★) | `parse/__init__.py` | **68%** (17/25) |
+| parsy (чужой репозиторий, 451★) | `src/parsy/__init__.py` | **75%** (18/24) |
+
+Sub-25% на всех собственных проектах, прошедших ревью и зелёный CI, — и
+заметно выше на зрелых чужих библиотеках с годами контрибьюторов, что
+ожидаемо и служит sanity-check для самого инструмента. На встроенном
+бенчмарке с заранее задокументированными слепыми пятнами (`python
+scripts/benchmark.py`, офлайн и детерминированно) мутации поймали 18 из 22
+известных пятен плюс 7 незадокументированных, при доле непригодных
+(non-viable) мутантов около 5%. Поддерживает OpenRouter и прямой Anthropic
+API как провайдеры, стоимость и число неприменимых мутантов — часть отчёта
+о каждом прогоне.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
 ## 🏆 Хакатоны
 
 Люблю формат «от задачи до работающего прототипа за сутки» — и в каждом хакатоне
