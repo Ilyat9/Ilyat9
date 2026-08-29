@@ -169,28 +169,6 @@ Sub-25% on my own projects with green CI — and noticeably higher on mature thi
 
 <br/>
 
-### 🎨&nbsp; [SkilLet](https://github.com/Ilyat9/SkilLet)
-<sub>a full-stack skill-tree learning platform with an interactive canvas</sub>
-
-An RPG-style learning platform where progress is represented as a directed acyclic graph (DAG) of skills, not a linear course. When an AI product or agentic pipeline needs a custom, non-trivial UI — graphs, nodes, a drag-and-drop canvas — that Streamlit/Gradio can't provide, I build it myself.
-
-- **Interactive canvas** — DAG visualization and editing on `@xyflow/react` (ReactFlow): draggable nodes, skill dependencies, progress state.
-- **AI Tree Generator** — generates an 8–20 node tree from a topic via an OpenAI-compatible API; edges returned by the model are filtered by cycle detection (self-loops, duplicates, and edges that would break the DAG invariant are dropped).
-- **Engineering:** Next.js 15 (App Router, Server Actions), React 19, TypeScript 5 (zero-any policy), Feature-Sliced Design, PostgreSQL + Prisma ORM, Vitest against a real database, Docker.
-
-<p>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/ReactFlow-FF0072?style=flat-square"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
-
-<br/>
-
 ## 🏆 Hackathons
 
 <table>
@@ -227,6 +205,7 @@ An RPG-style learning platform where progress is represented as a directed acycl
 | 🏰 | [**Fortress API**](https://github.com/Ilyat9/Fortress-api) | A fully observable FastAPI service: API → Service → Repository, PostgreSQL + Redis, OpenTelemetry + Jaeger, Prometheus + Grafana, strict mypy in CI |
 | 🤖 | [**CogniWeb Agent**](https://github.com/Ilyat9/CogniWeb_Agent) | An autonomous ReAct-based web agent: 11 tools, loop detection, state snapshots on failure, runs within a free-tier model's 16k context |
 | 🛡 | [**FakeDetect**](https://github.com/Ilyat9/FakeDetect) | A counterfeit detector for marketplaces using vision models: parsing WB / Ozon / Yandex Market, batch processing, aggregating verdicts from multiple models, 206 tests (139 pytest + 67 Vitest) |
+| 🌳 | [**SkilLet**](https://github.com/Ilyat9/SkilLet) | An RPG-style skill-tree learning platform built on a DAG: an interactive ReactFlow canvas, an AI tree generator from a topic (OpenAI-compatible API) with cycle filtering, Next.js 15 / React 19 / TypeScript strict, Prisma + PostgreSQL |
 
 <br/>
 
