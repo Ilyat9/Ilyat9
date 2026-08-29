@@ -169,28 +169,6 @@ Sub-25% на собственных проектах с зелёным CI — и
 
 <br/>
 
-### 🎨&nbsp; [SkilLet](https://github.com/Ilyat9/SkilLet)
-<sub>фуллстек-платформа обучения на графах навыков с интерактивным канвасом</sub>
-
-RPG-платформа обучения, где прогресс представлен направленным ациклическим графом (DAG) навыков, а не линейным курсом. Когда AI-продукту или агентному пайплайну нужен кастомный сложный UI — графы, ноды, drag-and-drop канвас — которого не даст Streamlit/Gradio, делаю его сам.
-
-- **Интерактивный канвас** — визуализация и редактирование DAG на `@xyflow/react` (ReactFlow): перетаскивание узлов, зависимости между навыками, состояние прогресса.
-- **AI Tree Generator** — по теме генерирует дерево из 8–20 узлов через OpenAI-совместимый API; связи от модели фильтруются проверкой на циклы (самопетли, дубликаты и рёбра, ломающие DAG-инвариант, отбрасываются).
-- **Инженерия:** Next.js 15 (App Router, Server Actions), React 19, TypeScript 5 (zero-any policy), Feature-Sliced Design, PostgreSQL + Prisma ORM, Vitest на реальной БД, Docker.
-
-<p>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/ReactFlow-FF0072?style=flat-square"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
-
-<br/>
-
 ## 🏆 Хакатоны
 
 <table>
@@ -227,6 +205,7 @@ RPG-платформа обучения, где прогресс предста�
 | 🏰 | [**Fortress API**](https://github.com/Ilyat9/Fortress-api) | FastAPI-сервис с полной наблюдаемостью: API → Service → Repository, PostgreSQL + Redis, OpenTelemetry + Jaeger, Prometheus + Grafana, mypy strict в CI |
 | 🤖 | [**CogniWeb Agent**](https://github.com/Ilyat9/CogniWeb_Agent) | Автономный веб-агент на ReAct: 11 инструментов, детекция зацикливаний, снимки состояния при сбоях, работа в 16k контексте free-tier модели |
 | 🛡 | [**FakeDetect**](https://github.com/Ilyat9/FakeDetect) | Детектор контрафакта на маркетплейсах через vision-модели: парсинг WB / Ozon / Яндекс Маркет, батч-обработка, агрегация вердиктов нескольких моделей, 206 тестов (139 pytest + 67 Vitest) |
+| 🌳 | [**SkilLet**](https://github.com/Ilyat9/SkilLet) | RPG-платформа обучения на графах навыков (DAG): интерактивный канвас на ReactFlow, AI-генератор деревьев по теме (OpenAI-совместимый API) с фильтрацией циклов, Next.js 15 / React 19 / TypeScript strict, Prisma + PostgreSQL |
 
 <br/>
 
