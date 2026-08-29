@@ -1,3 +1,7 @@
+<p align="right">
+<a href="README_en.md">🇬🇧 English</a> · <b>🇷🇺 Русский</b>
+</p>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:0F2027&height=230&section=header&text=Привет,%20я%20Илья&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=LLM%20/%20AI%20/%20ML%20Engineer&descAlignY=58&descSize=18" width="100%"/>
