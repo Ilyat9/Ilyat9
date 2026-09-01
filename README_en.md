@@ -23,9 +23,10 @@
 
 <table>
 <tr><td><b>Commercial LLM/OSINT</b></td><td>224 commits · multi-stage LLM pipeline · ~100+ Playwright e2e tests</td></tr>
-<tr><td><b><a href="https://github.com/Ilyat9/cityfeed">CityFeed</a></b></td><td>End-to-end ML: deduplication, HDBSCAN clustering, personalized ranking, LLM summarization · NDCG@5 <b>0.611</b></td></tr>
+<tr><td><b><a href="https://github.com/Ilyat9/cityfeed">CityFeed</a></b></td><td>End-to-end ML: deduplication, clustering, personalized ranking, LLM summarization · NDCG@5 (backoff) <b>0.611</b></td></tr>
 <tr><td><b><a href="https://github.com/Ilyat9/semantic-plagiarism-detector">Semantic Plagiarism Detector</a></b></td><td>Bi-encoder → cross-encoder · calibrated on PAWS and a custom corpus · F1 <b>0.856</b>, ROC-AUC <b>0.935</b></td></tr>
-<tr><td><b><a href="https://github.com/Ilyat9/mutagen-cli">mutagen-cli</a></b></td><td>LLM-driven mutation testing for pytest · PyPI · diff-based analysis · validated on five real-world projects</td></tr>
+<tr><td><b><a href="https://github.com/Ilyat9/agentalyze">Agentalyze</a></b></td><td>Eval harness for browser-based LLM agents · 30 tasks, 6 categories, 12 verifiers · 232 tests · <a href="https://agentalyze-demo.onrender.com/demo">live demo</a></td></tr>
+<tr><td><b><a href="https://github.com/Ilyat9/mutagen-cli">mutagen-cli</a></b></td><td>LLM-driven mutation testing for pytest · PyPI · diff-based analysis · validated on six real-world projects</td></tr>
 <tr><td><b>Hackathons</b></td><td>HSE × Wildberries — <b>top-10 solo</b> · Nuclear IT Hack MEPhI — <b>round of 16</b> · SBER HACK SPRING — <b>top-6</b></td></tr>
 </table>
 
@@ -68,18 +69,18 @@ Shipped two more internal tools to end users *(repositories private)*:
 <br/>
 
 ### 📰&nbsp; [CityFeed](https://github.com/Ilyat9/cityfeed)
-<sub>end-to-end ML system for a personalized news feed</sub>
+<sub>end-to-end ML system for a personalized news feed on Telegram</sub>
 
-Collects city news from media outlets and Telegram channels, merges summaries into events, groups events into storylines, and learns from each user's 👍/👎. Every component has a baseline, a reproducible report (`cityfeed eval`), and error analysis.
+Collects city news from media outlets and Telegram channels, merges summaries into events, groups events into storylines, and learns from each user's 👍/👎. Runs as a "laptop — heavy daily run" and "server — lightweight 24/7 Telegram bot" pair. Every component has a baseline, a reproducible report (`cityfeed eval`), and error analysis.
 
 | Component | Approach | Result |
 |---|---|---|
-| Deduplication | blocking + a trainable pairwise scorer over 9 features + complete-linkage guard | F1 **1.000** vs. 0.967 for the TF-IDF baseline; blocking's recall ceiling is 0.884 |
-| Clustering | HDBSCAN over a 3-day sliding window, storylines live longer than a day | ARI 0.373 — on par with KMeans given the true `k` |
-| Ranking | global → personal backoff, features frozen at impression time | NDCG@5 **0.611** vs. 0.521 for the heuristic and 0.390 for random order |
+| Deduplication | blocking + a trainable pairwise scorer over 9 features + complete-linkage guard | F1 **1.000** vs. 0.967 for the TF-IDF baseline |
+| Clustering | HDBSCAN (with an agglomerative fallback) over a 3-day sliding window | ARI ≈ 0.37 — on par with KMeans given the true `k` |
+| Ranking | global → personal backoff, features frozen at impression time | NDCG@5 **0.611** (backoff) vs. 0.521 for the heuristic and 0.390 for random order |
 | Summarization | local LLM (Ollama) + programmatic evidence verification | verification failure → retry → graceful degradation to extractive summarization, no hallucinations |
 
-> Metrics were measured on a synthetic corpus with known ground truth. Personalization's gain over global (+0.008) falls within the confidence interval — this is shown honestly in the report, not hidden.
+> Heavy dependencies (`sentence-transformers`, `hdbscan`, `lightgbm`, `telethon`, `python-telegram-bot`) are optional: without them the core runs on documented fallbacks (a hashing embedder, agglomerative clustering, HistGradientBoosting, extractive summaries) — and those are exactly what runs in CI. Whichever backend ran is recorded in the report.
 
 <p>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
@@ -97,7 +98,7 @@ Collects city news from media outlets and Telegram channels, merges summaries in
 
 Web service: document (`.docx` / `.pdf` / `.txt`) → source search on the web → a verdict per fragment (verbatim / paraphrase / original) → PDF report.
 
-Two-stage comparison: a bi-encoder filters out irrelevant candidates, a cross-encoder re-checks the top-k. Thresholds calibrated on the PAWS dev set and a custom labeled corpus (125 pairs, including hard negatives).
+Two-stage comparison: a bi-encoder filters out irrelevant candidates, a cross-encoder re-checks the top-k. Thresholds calibrated on the PAWS dev set and a custom labeled corpus (80 pairs, including partial-borrowing cases; overall accuracy on it is 0.752).
 
 **Ablation, PAWS test (n=2000):**
 
@@ -125,12 +126,13 @@ Seven failure-analysis cases are written up: why the PAWS-optimal threshold is s
 ### 🕹️&nbsp; [Agentalyze](https://github.com/Ilyat9/agentalyze)
 <sub>eval harness for browser-based LLM agents</sub>
 
-A benchmark of 30 hand-written agentic web tasks (6 categories, each targeting a specific failure mode — wrong tool choice, hallucinated element, looping) run on local HTML fixtures and real Chromium.
+A benchmark of 30 hand-written agentic web tasks (6 categories, each targeting a specific failure mode — wrong tool choice, hallucinated element, looping) run on local HTML fixtures and real Chromium. The project is complete, and a [live demo](https://agentalyze-demo.onrender.com/demo) is available — run a browser agent on your own API key right in the browser.
 
 - **The model doesn't decide the verdict.** Success is determined by a programmatic verifier on the final DOM (12 verifiers: page markers, field values, cookies, selectors) — not LLM-as-a-judge self-assessment.
 - **Full tracing.** Every step of the ReAct loop is dumped as JSON: context, model response, tool called, DOM hash, screenshot, tokens, latency.
 - **Regression gate for CI.** Detects regressions between two runs with standardized exit codes (0/1/2), ready to block a pull request.
 - Compares models on identical tasks and tools, with a report on metrics, cost, and latency; supports any OpenAI-compatible provider plus local Ollama.
+- 232 tests in CI, strict mypy, an HTTP API for service mode.
 
 <p>
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
@@ -147,17 +149,18 @@ A benchmark of 30 hand-written agentic web tasks (6 categories, each targeting a
 
 The CLI plants plausible bugs into changed code — off-by-one errors, a forgotten cache invalidation, swapped arguments — and reruns the tests. A surviving mutant is reported as a concrete failure scenario. The LLM reads the function and its tests and targets blind spots instead of a fixed set of operators. Works diff-based, doesn't touch the source, and runs only the relevant tests.
 
-Validated on five real-world projects with already-green tests — three of my own and two independent third-party ones:
+Validated on six real-world projects with already-green tests — four of my own and two independent third-party ones:
 
-| Project | Scope | Mutation score |
-|---|---|---:|
-| semantic-plagiarism-detector | `core/` (33 functions) | **21%** (5/24 killed) |
-| cityfeed | `rank/` / `dedup/` | **20%** / **24%** |
-| CogniWeb_Agent | `agent/`, `infrastructure/`, `utils/` | 12% / 5% / 4% |
-| parse (third-party, 1.8k★) | `parse/__init__.py` | **68%** (17/25) |
-| parsy (third-party, 451★) | `src/parsy/__init__.py` | **75%** (18/24) |
+| Project | Mutation score | What it found |
+|---|---:|---|
+| Polygon (validation, ground truth) | **43%** | the method works |
+| semantic-plagiarism-detector | **21%** | thresholds stay swapped; language is detected from the first letter |
+| cityfeed | **20% / 24%** | the event-merging guard can be bypassed; off-by-one in n-grams |
+| CogniWeb_Agent | **7%** | all three top mutants are inversions of security checks: captcha, proxy, hidden elements |
+| parse (third-party, 1.8k★) | **68%** | boundary conditions on timezones; off-by-one in hex/octal/binary literals |
+| parsy (third-party, 451★) | **75%** | error meta-logic: a swallowed exception, a wrong boundary, a lost index |
 
-Sub-25% on my own projects with green CI — and noticeably higher on mature third-party libraries with years of contributors, which is expected and serves as a sanity check for the tool. On the built-in offline benchmark, mutations caught 18 of 22 documented blind spots plus 7 undocumented ones, with a non-viable mutant rate of around 5%. Supports OpenRouter and the direct Anthropic API as providers.
+Sub-25% on my own projects with green CI — and noticeably higher on mature third-party libraries with years of contributors, which is expected and serves as a sanity check for the tool. Cost to audit a module: $0.13–0.35. Supports OpenRouter and the direct Anthropic API as providers.
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -203,9 +206,9 @@ Sub-25% on my own projects with green CI — and noticeably higher on mature thi
 | | Project | What it is |
 |---|---|---|
 | 🏰 | [**Fortress API**](https://github.com/Ilyat9/Fortress-api) | A fully observable FastAPI service: API → Service → Repository, PostgreSQL + Redis, OpenTelemetry + Jaeger, Prometheus + Grafana, strict mypy in CI |
-| 🤖 | [**CogniWeb Agent**](https://github.com/Ilyat9/CogniWeb_Agent) | An autonomous ReAct-based web agent: 11 tools, loop detection, state snapshots on failure, runs within a free-tier model's 16k context |
-| 🛡 | [**FakeDetect**](https://github.com/Ilyat9/FakeDetect) | A counterfeit detector for marketplaces using vision models: parsing WB / Ozon / Yandex Market, batch processing, aggregating verdicts from multiple models, 206 tests (139 pytest + 67 Vitest) |
-| 🌳 | [**SkilLet**](https://github.com/Ilyat9/SkilLet) | An RPG-style skill-tree learning platform built on a DAG: an interactive ReactFlow canvas, an AI tree generator from a topic (OpenAI-compatible API) with cycle filtering, Next.js 15 / React 19 / TypeScript strict, Prisma + PostgreSQL |
+| 🤖 | [**CogniWeb Agent**](https://github.com/Ilyat9/CogniWeb_Agent) | An autonomous ReAct-based web agent: 24 tools, context compaction for weaker models, checkpoint/resume with auto-rollback, loop detection, runs within a free-tier model's 16k context |
+| 🛡 | [**FakeDetect**](https://github.com/Ilyat9/FakeDetect) | A counterfeit detector for marketplaces using vision models: parsing WB / Ozon / Yandex Market, batch processing, aggregating verdicts from multiple models, 178 tests (113 pytest + 65 Vitest/RTL/MSW), SLO load testing with Locust |
+| 🌳 | [**SkilLet**](https://github.com/Ilyat9/SkilLet) | An RPG-style skill-tree learning platform built on a DAG: an interactive ReactFlow canvas, an AI tree generator from a topic (OpenAI-compatible API) with cycle filtering, Next.js 15 / React 19 / TypeScript strict, Prisma + PostgreSQL · [live demo](https://skil-let.vercel.app) |
 
 <br/>
 
