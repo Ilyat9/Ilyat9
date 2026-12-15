@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184" role="img" aria-label="Achievements">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.t{opacity:0;animation:toast 10s infinite both}
+@keyframes toast{0%{opacity:0;transform:translateX(-26px)}6%{opacity:1;transform:translateX(0)}92%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.t{opacity:1}}
+</style>
+<g class="t" style="animation-delay:0.0s"><g transform="translate(0,6)">
+<rect x="0.5" y="0.5" width="410" height="72" rx="6" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="4" height="72" rx="2" fill="#ffd166"/>
+<g transform="translate(16,10)">
+<path d="M14 6h26v10c0 8-6 14-13 14S14 24 14 16z" fill="#ffd166"/>
+<path d="M14 9H8c0 8 3 12 8 13M40 9h6c0 8-3 12-8 13" fill="none" stroke="#ffd166" stroke-width="3"/>
+<rect x="24" y="30" width="6" height="7" fill="#ffd166" fill-opacity=".8"/>
+<rect x="17" y="37" width="20" height="4" rx="1" fill="#ffd166"/>
+</g>
+<text x="84" y="24" font-size="10" letter-spacing="2" fill="#ffd166">ACHIEVEMENT UNLOCKED</text>
+<text x="84" y="45" font-size="16" font-weight="700" fill="#e6edf3">TOP-6 · SBER HACK SPRING</text>
+<text x="84" y="63" font-size="12" fill="#8b9bab">Что поесть: GigaChat + корзина</text>
+</g></g><g class="t" style="animation-delay:0.45s"><g transform="translate(420,6)">
+<rect x="0.5" y="0.5" width="410" height="72" rx="6" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="4" height="72" rx="2" fill="#c0c8d4"/>
+<g transform="translate(16,10)">
+<path d="M14 6h26v10c0 8-6 14-13 14S14 24 14 16z" fill="#c0c8d4"/>
+<path d="M14 9H8c0 8 3 12 8 13M40 9h6c0 8-3 12-8 13" fill="none" stroke="#c0c8d4" stroke-width="3"/>
+<rect x="24" y="30" width="6" height="7" fill="#c0c8d4" fill-opacity=".8"/>
+<rect x="17" y="37" width="20" height="4" rx="1" fill="#c0c8d4"/>
+</g>
+<text x="84" y="24" font-size="10" letter-spacing="2" fill="#c0c8d4">ACHIEVEMENT UNLOCKED</text>
+<text x="84" y="45" font-size="16" font-weight="700" fill="#e6edf3">TOP-10 · ВШЭ x Wildberries</text>
+<text x="84" y="63" font-size="12" fill="#8b9bab">Ритмы продаж · соло</text>
+</g></g><g class="t" style="animation-delay:0.9s"><g transform="translate(0,90)">
+<rect x="0.5" y="0.5" width="410" height="72" rx="6" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="4" height="72" rx="2" fill="#c0c8d4"/>
+<g transform="translate(16,10)">
+<path d="M14 6h26v10c0 8-6 14-13 14S14 24 14 16z" fill="#c0c8d4"/>
+<path d="M14 9H8c0 8 3 12 8 13M40 9h6c0 8-3 12-8 13" fill="none" stroke="#c0c8d4" stroke-width="3"/>
+<rect x="24" y="30" width="6" height="7" fill="#c0c8d4" fill-opacity=".8"/>
+<rect x="17" y="37" width="20" height="4" rx="1" fill="#c0c8d4"/>
+</g>
+<text x="84" y="24" font-size="10" letter-spacing="2" fill="#c0c8d4">ACHIEVEMENT UNLOCKED</text>
+<text x="84" y="45" font-size="16" font-weight="700" fill="#e6edf3">TOP-10 · RosEltorg</text>
+<text x="84" y="63" font-size="12" fill="#8b9bab">Семантический подбор закупок</text>
+</g></g><g class="t" style="animation-delay:1.35s"><g transform="translate(420,90)">
+<rect x="0.5" y="0.5" width="410" height="72" rx="6" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="4" height="72" rx="2" fill="#cd7f32"/>
+<g transform="translate(16,10)">
+<path d="M14 6h26v10c0 8-6 14-13 14S14 24 14 16z" fill="#cd7f32"/>
+<path d="M14 9H8c0 8 3 12 8 13M40 9h6c0 8-3 12-8 13" fill="none" stroke="#cd7f32" stroke-width="3"/>
+<rect x="24" y="30" width="6" height="7" fill="#cd7f32" fill-opacity=".8"/>
+<rect x="17" y="37" width="20" height="4" rx="1" fill="#cd7f32"/>
+</g>
+<text x="84" y="24" font-size="10" letter-spacing="2" fill="#cd7f32">ACHIEVEMENT UNLOCKED</text>
+<text x="84" y="45" font-size="16" font-weight="700" fill="#e6edf3">1/8 FINAL · Nuclear IT Hack</text>
+<text x="84" y="63" font-size="12" fill="#8b9bab">mesh-мессенджер за 30 часов</text>
+</g></g>
+</svg>

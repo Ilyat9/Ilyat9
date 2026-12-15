@@ -1,290 +1,194 @@
-<p align="right">
-<a href="README_en.md">🇬🇧 English</a> · <b>🇷🇺 Русский</b>
-</p>
+<!-- ↑ ↑ ↓ ↓ ← → ← → B A -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:0F2027&height=230&section=header&text=Привет,%20я%20Илья&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=LLM%20/%20AI%20/%20ML%20Engineer&descAlignY=58&descSize=18" width="100%"/>
+# Илья
 
-<a href="https://t.me/NeIlyat9"><img src="https://img.shields.io/badge/Telegram-@NeIlyat9-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="mailto:afrom205@gmail.com"><img src="https://img.shields.io/badge/Email-afrom205%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://pypi.org/user/Ilyat9/"><img src="https://img.shields.io/badge/PyPI-Ilyat9-3775A9?style=for-the-badge&logo=pypi&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Москва-2C5364?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+**LLM / NLP / ML engineer** · студент 3 курса ПМИ, МАИ · Москва
+
+<a href="https://t.me/NeIlyat9"><img src="https://img.shields.io/badge/telegram-@NeIlyat9-26A5E4?style=flat-square&logo=telegram&logoColor=white"/></a>
+<a href="mailto:afrom205@gmail.com"><img src="https://img.shields.io/badge/mail-afrom205@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://pypi.org/user/Ilyat9/"><img src="https://img.shields.io/badge/pypi-mutagen--cli-3775A9?style=flat-square&logo=pypi&logoColor=white"/></a>
+
+<br/>
+
+<img src="assets/room.jpg" width="100%" alt="Моя комната, собранная в Blender"/>
+
+<sub>Моя комната, собранная в Blender. Интерактивная версия скоро.</sub>
 
 </div>
 
-<br/>
+<p align="right"><sub><a href="README_en.md">EN</a> · RU</sub></p>
 
-Студент 3 курса ПМИ МАИ, Москва. Последний год строю системы вокруг LLM и NLP: многостадийные поисковые пайплайны, семантический поиск и реранжирование, дедупликацию, кластеризацию и детекцию перефраза. Бэкенд — инженерный фундамент: ML-решения доезжают до пользователей в виде API. Английский — B2.
-
-<br/>
-
-## 📌 Главное за 30 секунд
-
-<table>
-<tr><td><b>Коммерческий LLM/OSINT</b></td><td>224 коммита · многостадийный LLM-пайплайн · ~100+ e2e-тестов на Playwright</td></tr>
-<tr><td><b><a href="https://github.com/Ilyat9/cityfeed">CityFeed</a></b></td><td>End-to-end ML: дедупликация, кластеризация, персональное ранжирование, LLM-суммаризация · NDCG@5 (backoff) <b>0.611</b></td></tr>
-<tr><td><b><a href="https://github.com/Ilyat9/semantic-plagiarism-detector">Semantic Plagiarism Detector</a></b></td><td>Bi-encoder → cross-encoder · калибровка на PAWS и своём корпусе · F1 <b>0.856</b>, ROC-AUC <b>0.935</b></td></tr>
-<tr><td><b><a href="https://github.com/Ilyat9/agentalyze">Agentalyze</a></b></td><td>Eval harness для браузерных LLM-агентов · 30 задач, 6 категорий, 12 верификаторов · 232 теста · <a href="https://agentalyze-demo.onrender.com/demo">live-демо</a></td></tr>
-<tr><td><b><a href="https://github.com/Ilyat9/mutagen-cli">mutagen-cli</a></b></td><td>LLM-driven mutation testing для pytest · PyPI · diff-based анализ · проверено на шести реальных проектах</td></tr>
-<tr><td><b>Хакатоны</b></td><td>ВШЭ × Wildberries — <b>топ-10 соло</b> · Nuclear IT Hack МИФИ — <b>1/8 финала</b> · SBER HACK SPRING — <b>топ-6</b></td></tr>
-</table>
+Последний год строю системы вокруг LLM и NLP: многостадийные поисковые пайплайны, семантический поиск, реранжирование, дедупликацию, детекцию перефраза. Бэкенд для меня не отдельная профессия, а способ довезти модель до пользователя в виде API, а не оставить её в ноутбуке. Английский B2.
 
 <br/>
 
-## 💼 Опыт работы
+## Проекты
 
 <table>
 <tr>
-<td width="100%">
-
-**Младший разработчик · консалтинговое агентство**
-
-Корпоративная разведка, due diligence · `март 2026 — настоящее время` · Москва
-
-`224 коммита | команда 3+ разработчиков`
-
-Разрабатываю внутреннюю OSINT-платформу для проверки контрагентов: автоматизированный сбор и синтез информации об объекте в структурированный отчёт (веб-приложение + Telegram/email-боты). Продукт под NDA, поэтому ниже — классы задач без деталей реализации.
-
-- **LLM-исследование сущностей:** развивал и расширял многостадийный LLM-конвейер для автоматизированного сбора, извлечения и консолидации информации об объектах поиска. Обеспечил устойчивость через fallback-цепочку резервных моделей при отказах/ограничениях провайдера, вынес управление промптами в отдельный слой, ввёл настраиваемые лимиты на стоимость и глубину анализа.
-- **Асинхронный оркестратор проверок:** дорабатывал устойчивость параллельного выполнения десятков независимых проверок и обработку ошибок внешних интеграций; настраивал контейнеризованный деплой под новые модули.
-- **Модуль сетевой разведки (с нуля):** реализовал автоматизированный сбор открытых сетевых данных об объекте с контролем параллелизма и приоритизацией источников по доступности.
-- **Модуль оценки связанности ресурсов (с нуля):** реализовал систему сопоставления объектов по набору независимых признаков с итоговым скорингом уверенности; нашёл и устранил источники ложных срабатываний в проде.
-- **Система формирования отчётов:** переработал генератор итогового отчёта на новый формат вывода и практически полностью пересобрал визуальный слой — адаптивная вёрстка, единая дизайн-система, интерактивные элементы без зависимости от JavaScript (для совместимости с ограниченными встроенными браузерами), экспорт в распространённые офисные форматы прямо из интерфейса. ~100+ автоматизированных end-to-end тестов на кросс-браузерность, отзывчивость и доступность.
-- **Инженерная дисциплина:** регулярный рефакторинг монолитных модулей на независимые компоненты с явными зависимостями, устранение проблем безопасности (утечки в логи, ложные детекторы).
-
-Довёл до пользователей ещё два внутренних инструмента *(репозитории закрытые)*:
-
-- **Standalone-версия поискового движка** — портированный основной алгоритм в изолированный сервис с собственным интерфейсом, отображением хода выполнения в реальном времени и историей запусков. Доставка без установки дополнительного окружения.
-- **GUI-конвертер отчётов в табличный формат** — desktop-приложение с drag-and-drop и режимом пакетной обработки, полностью локальная обработка без внешних сервисов. Поддержка настраиваемых шаблонов и сохранения состояния между запусками; юнит-тесты; сборка под основные ОС.
-
-</td>
+<td><a href="https://github.com/Ilyat9/cityfeed"><img src="assets/card-cityfeed.svg" width="420" alt="cityfeed"/></a></td>
+<td><a href="https://github.com/Ilyat9/semantic-plagiarism-detector"><img src="assets/card-plagiarism.svg" width="420" alt="semantic-plagiarism-detector"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Ilyat9/agentalyze"><img src="assets/card-agentalyze.svg" width="420" alt="agentalyze"/></a></td>
+<td><a href="https://github.com/Ilyat9/mutagen-cli"><img src="assets/card-mutagen.svg" width="420" alt="mutagen-cli"/></a></td>
 </tr>
 </table>
 
+<details>
+<summary><b>cityfeed</b> · персональная новостная лента в Telegram</summary>
+
 <br/>
 
-## 🧠 ML / NLP проекты
+Городские новости из СМИ и пабликов → события → сюжеты → персональная лента. Учится на 👍/👎 каждого пользователя. Тяжёлый дневной прогон на ноутбуке, лёгкий бот 24/7 на сервере. У каждого компонента есть бейзлайн, воспроизводимый отчёт `cityfeed eval` и разбор ошибок.
 
-<br/>
-
-### 📰&nbsp; [CityFeed](https://github.com/Ilyat9/cityfeed)
-<sub>end-to-end ML-система персональной новостной ленты в Telegram</sub>
-
-Собирает городские новости из СМИ и Telegram-пабликов, сливает пересказы в события, группирует события в сюжеты и учится на 👍/👎 каждого пользователя. Работает как связка «ноутбук — тяжёлый дневной прогон» и «сервер — лёгкий Telegram-бот 24/7». У каждого компонента — бейзлайн, воспроизводимый отчёт (`cityfeed eval`) и разбор ошибок.
-
-| Компонент | Решение | Результат |
+| Этап | Решение | Результат |
 |---|---|---|
-| Дедупликация | blocking + обучаемый парный скорер на 9 признаках + complete-linkage guard | F1 **1.000** против 0.967 у TF-IDF-бейзлайна |
-| Кластеризация | HDBSCAN (с фолбэком на agglomerative) по скользящему окну 3 дня | ARI ≈ 0.37 — вровень с KMeans, которому подсказали истинное `k` |
-| Ранжирование | бэкофф global → personal, признаки фиксируются в момент показа | NDCG@5 **0.611** (backoff) против 0.521 у эвристики и 0.390 у случайного порядка |
-| Суммаризация | локальная LLM (Ollama) + программная верификация evidence | провал проверки → ретрай → деградация до экстрактива без галлюцинаций |
+| Дедупликация | blocking + парный скорер на 9 признаках + guard | F1 **1.000** (TF-IDF 0.967) |
+| Кластеризация | HDBSCAN, скользящее окно 3 дня | ARI ≈ 0.37, столько же у KMeans с подсказанным k |
+| Ранжирование | backoff: global → personal | NDCG@5 **0.611** (эвристика 0.521, random 0.390) |
+| Суммаризация | Ollama + программная проверка evidence | провал проверки → ретрай → экстрактив без галлюцинаций |
 
-> Тяжёлые зависимости (`sentence-transformers`, `hdbscan`, `lightgbm`, `telethon`, `python-telegram-bot`) опциональны: без них ядро работает на документированных фолбэках (hashing-эмбеддер, agglomerative-кластеризация, HistGradientBoosting, экстрактивные пересказы) — именно они гоняются в CI. Какой бэкенд отработал, фиксируется в отчёте.
+Тяжёлые зависимости (`sentence-transformers`, `hdbscan`, `lightgbm`, `telethon`) опциональны. Без них ядро работает на задокументированных фолбэках, их же гоняет CI. Какой бэкенд отработал, пишется в отчёт.
 
-<p>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/sentence--transformers-FF6F00?style=flat-square&logo=huggingface&logoColor=white"/>
-<img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
+</details>
+
+<details>
+<summary><b>semantic-plagiarism-detector</b> · детекция заимствований и перефраза</summary>
 
 <br/>
 
-### 🔍&nbsp; [Semantic Plagiarism Detector](https://github.com/Ilyat9/semantic-plagiarism-detector)
-<sub>детекция заимствований и перефраза</sub>
+`.docx` / `.pdf` / `.txt` → поиск источников в сети → вердикт по каждому фрагменту (verbatim / paraphrase / original) → PDF-отчёт. Bi-encoder отсекает мусор, cross-encoder перепроверяет top-k. Пороги откалиброваны на PAWS dev и собственном корпусе из 80 пар, accuracy на нём 0.752.
 
-Веб-сервис: документ (`.docx` / `.pdf` / `.txt`) → поиск источников в интернете → вердикт по каждому фрагменту (verbatim / paraphrase / original) → PDF-отчёт.
-
-Двухстадийное сравнение: би-энкодер отсекает нерелевантное, кросс-энкодер перепроверяет топ-k. Пороги откалиброваны на PAWS dev и собственном размеченном корпусе (80 пар, включая частичные заимствования; итоговая accuracy на нём — 0.752).
-
-**Ablation, PAWS test (n=2000):**
-
-| Подход | F1 | ROC-AUC | STS-B Spearman |
-|---|---|---|---|
+| PAWS test, n=2000 | F1 | ROC-AUC | STS-B Spearman |
+|---|---:|---:|---:|
 | TF-IDF + cosine (baseline) | 0.645 | 0.708 | 0.709 |
 | Bi-encoder MiniLM | 0.608 | 0.650 | 0.867 |
-| Bi → Cross-encoder stsb-roberta (zero-shot, дефолт пайплайна) | 0.619 | 0.613 | **0.919** |
-| Bi → Cross-encoder **fine-tuned** (PAWS train, 2 эпохи) | **0.856** | **0.935** | 0.883 |
+| Bi → cross-encoder, zero-shot (дефолт) | 0.619 | 0.613 | **0.919** |
+| Bi → cross-encoder, fine-tuned | **0.856** | **0.935** | 0.883 |
 
-> Fine-tuning даёт +24pp F1 — и ломает калибровку градуированного сходства (STS-B Pearson 0.920 → 0.724). Продуктовый вердикт строится на пороге по абсолютному значению скора, поэтому в дефолте пайплайна осталась zero-shot модель: **лучший результат в таблице и правильный выбор для задачи здесь не совпадают.**
+Fine-tuning даёт +24 п.п. F1 и ломает калибровку градуированного сходства: STS-B Pearson падает с 0.920 до 0.724. Вердикт строится на пороге по абсолютному скору, поэтому в дефолте осталась zero-shot модель. Лучшая строка в таблице и правильный выбор для задачи не совпали. Семь кейсов failure analysis разобраны письменно.
 
-Семь кейсов failure analysis разобраны письменно: почему оптимальный на PAWS порог систематически хуже на естественных текстах, почему retrieval-кросс-энкодер — плохой скорер сходства, как sigmoid поверх нормализованного выхода уничтожил разделение классов.
+</details>
 
-<p>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/sentence--transformers-FF6F00?style=flat-square&logo=huggingface&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
+<details>
+<summary><b>agentalyze</b> · eval harness для браузерных LLM-агентов · <a href="https://agentalyze-demo.onrender.com/demo">live demo</a></summary>
 
 <br/>
 
-### 🕹️&nbsp; [Agentalyze](https://github.com/Ilyat9/agentalyze)
-<sub>eval harness для браузерных LLM-агентов</sub>
+30 рукописных задач в 6 категориях, каждая целится в свой failure mode: не тот инструмент, галлюцинация элемента, зацикливание. Реальный Chromium и локальные HTML-фикстуры.
 
-Бенчмарк из 30 рукописных агентных веб-задач (6 категорий, каждая целится в конкретный failure mode — неверный выбор инструмента, галлюцинация элемента, зацикливание) на локальных HTML-фикстурах и реальном Chromium. Проект завершён, доступно [live-демо](https://agentalyze-demo.onrender.com/demo) — можно запустить браузерного агента на своём API-ключе прямо в браузере.
+- Вердикт выносит не модель. 12 программных верификаторов проверяют финальный DOM, cookies и значения полей. LLM-as-a-judge нет.
+- Каждый шаг ReAct-цикла дампится в JSON: контекст, ответ, tool call, хэш DOM, скриншот, токены, латентность.
+- Regression-гейт для CI между двумя прогонами, exit-коды 0 / 1 / 2.
+- Любой OpenAI-совместимый провайдер и локальная Ollama. 232 теста, `mypy --strict`.
 
-- **Вердикт решает не модель.** Успех определяет программный верификатор по финальному DOM (12 верификаторов: маркеры на странице, значения полей, cookies, селекторы) — не самооценка LLM-as-a-judge.
-- **Полная трассировка.** Каждый шаг ReAct-цикла — JSON-дамп: контекст, ответ модели, вызванный инструмент, хэш DOM, скриншот, токены, латентность.
-- **Regression-гейт для CI.** Detect деградации между двумя прогонами со стандартизированными exit-кодами (0/1/2), готово для блокировки в pull request.
-- Сравнение моделей на равных задачах и инструментах, с отчётом по метрикам, цене и латентности; поддержка любого OpenAI-совместимого провайдера и локальной Ollama.
-- 232 теста в CI, строгий mypy, HTTP API для сервисного режима.
+</details>
 
-<p>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Chromium-4285F4?style=flat-square&logo=googlechrome&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
+<details>
+<summary><b>mutagen-cli</b> · mutation testing, где мутантов пишет LLM · <code>pip install mutagen-cli</code></summary>
 
 <br/>
 
-### 🧬&nbsp; [mutagen-cli](https://github.com/Ilyat9/mutagen-cli)
-<sub>LLM-driven mutation testing для pytest · <code>pip install mutagen-cli</code></sub>
-
-CLI подсаживает в изменённый код правдоподобные баги — off-by-one, забытую инвалидацию кэша, перепутанные аргументы — и перезапускает тесты. Выживший мутант репортится как конкретный сценарий отказа. LLM читает функцию и её тесты и целится в слепые пятна вместо фиксированного набора операторов. Работает diff-based, не меняет исходники, запускает только релевантные тесты.
-
-Проверено на шести реальных проектах с уже зелёными тестами — четырёх собственных и двух независимых чужих:
+Читает функцию и её тесты, подсаживает правдоподобные баги (off-by-one, забытая инвалидация кэша, перепутанные аргументы) и перезапускает тесты. Выживший мутант приходит как конкретный сценарий отказа. Работает по диффу, исходники не трогает, гоняет только релевантные тесты. Аудит модуля стоит $0.13–0.35.
 
 | Проект | Mutation score | Что нашлось |
 |---|---:|---|
-| Полигон (валидация, ground truth) | **43%** | метод работает |
-| semantic-plagiarism-detector | **21%** | пороги сохраняются перепутанными; язык определяется по первой букве |
-| cityfeed | **20% / 24%** | guard склейки событий можно обойти; off-by-one в n-граммах |
-| CogniWeb_Agent | **7%** | все три главных мутанта — инверсии проверок безопасности: капча, прокси, невидимые элементы |
-| parse (чужой репозиторий, 1.8k★) | **68%** | boundary-условия на часовых поясах; off-by-one в hex/octal/binary литералах |
-| parsy (чужой репозиторий, 451★) | **75%** | мета-логика ошибок: проглоченное исключение, неверная граница, потерянный index |
+| Полигон (ground truth) | **43%** | инструмент работает |
+| semantic-plagiarism-detector | **21%** | пороги можно перепутать; язык определяется по первой букве |
+| cityfeed | **20% / 24%** | guard склейки событий обходится; off-by-one в n-граммах |
+| CogniWeb_Agent | **7%** | топ-3 мутанта — инверсии проверок безопасности |
+| parse (чужой, 1.8k★) | **68%** | boundary-условия на часовых поясах; hex/octal/binary литералы |
+| parsy (чужой, 451★) | **75%** | проглоченное исключение, неверная граница, потерянный index |
 
-Sub-25% на собственных проектах с зелёным CI — и заметно выше на зрелых чужих библиотеках с годами контрибьюторов, что ожидаемо и служит sanity-check для инструмента. Стоимость аудита модуля — $0.13–0.35. Поддерживает OpenRouter и прямой Anthropic API как провайдеры.
+Ниже 25% на собственных проектах с зелёным CI и 68–75% на зрелых чужих библиотеках. Это ожидаемо и служит sanity-check для самого инструмента.
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-</p>
+</details>
 
 <br/>
 
-## 🏆 Хакатоны
+## Достижения
 
-<table>
-<tr>
-<td width="30%"><b>«Ритмы продаж»</b><br/><sub>ВШЭ × Wildberries · январь 2026</sub></td>
-<td width="15%" align="center"><b>Топ-10</b><br/><sub>соло</sub></td>
-<td>Анализ и прогнозирование динамики продаж на временных рядах: обработка больших массивов данных, выявление закономерностей в поведении покупателей.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/K4rens/geobustards-messenger">Nuclear IT Hack 2026</a></b><br/><sub>НИЯУ МИФИ · март 2026</sub></td>
-<td align="center"><b>1/8 финала</b></td>
-<td>Децентрализованный mesh-мессенджер без интернета: узлы строят сеть и передают сообщения, файлы, голос напрямую через TCP/UDP. С нуля за 30 часов, команда из трёх. <b>Моя зона — весь сетевой слой</b>: mesh на asyncio, flooding-маршрутизация с дедупликацией, передача файлов и голоса, шифрование Fernet.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/Egor-Pomidor-pdf/SBER_HACK_SPRING_2026">SBER HACK SPRING 2026</a></b><br/><sub>март 2026</sub></td>
-<td align="center"><b>Топ-6</b></td>
-<td>Фича «Что поесть»: GigaChat генерирует рацион под остаток КБЖУ, система находит ингредиенты в магазинах Купера и собирает корзину. <b>Моя зона — вся LLM-часть</b>: GigaChatService, PromptBuilder, обработка аллергий, валидация JSON с retry.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/Ilyat9/RosEltorg">RosEltorg</a></b><br/><sub>апрель 2026 · команда 4 чел.</sub></td>
-<td align="center"><b>Топ-10</b></td>
-<td>Семантический подбор госзакупок: pgvector (ivfflat, ANN top-20) → rubert-tiny2 (косинусная близость, топ-3). Всё локально, без внешних LLM API. <b>Моя зона — backend-пайплайн матчинга</b> (`matcher.py`, `database.py`): двухстадийный поиск, ОКПД2-префильтр с откатом, батчевая векторизация, вынос матчинга в `run_in_executor`.</td>
-</tr>
-</table>
+<div align="center">
+<img src="assets/achievements.svg" width="840" alt="хакатоны"/>
+</div>
+
+<details>
+<summary>Кто что делал</summary>
 
 <br/>
 
-## 🧱 Инженерная база
+- **[Nuclear IT Hack](https://github.com/K4rens/geobustards-messenger)** · МИФИ, март 2026, 30 часов, команда из трёх. Mesh-мессенджер без интернета. Мой слой: весь сетевой. Mesh на asyncio, flooding-маршрутизация с дедупликацией, файлы и голос по TCP/UDP, шифрование Fernet.
+- **[SBER HACK SPRING](https://github.com/Egor-Pomidor-pdf/SBER_HACK_SPRING_2026)** · март 2026. GigaChat подбирает рацион под остаток КБЖУ и собирает корзину в Купере. Моя зона: вся LLM-часть. `GigaChatService`, `PromptBuilder`, аллергии, валидация JSON с retry.
+- **[RosEltorg](https://github.com/Ilyat9/RosEltorg)** · апрель 2026, команда из четырёх. Семантический подбор госзакупок: pgvector (ivfflat, ANN top-20) → rubert-tiny2 (top-3), всё локально, без внешних LLM API. Моя зона: backend матчинга. Двухстадийный поиск, ОКПД2-префильтр с откатом, батчевая векторизация, матчинг в `run_in_executor`.
+- **ВШЭ × Wildberries «Ритмы продаж»** · январь 2026, топ-10 соло. Прогноз продаж на временных рядах.
 
-<sub>До ML — год бэкенда. Ровно та часть, без которой ML не доезжает до пользователя.</sub>
-
-| | Проект | Что это |
-|---|---|---|
-| 🏰 | [**Fortress API**](https://github.com/Ilyat9/Fortress-api) | FastAPI-сервис с полной наблюдаемостью: API → Service → Repository, PostgreSQL + Redis, OpenTelemetry + Jaeger, Prometheus + Grafana, mypy strict в CI |
-| 🤖 | [**CogniWeb Agent**](https://github.com/Ilyat9/CogniWeb_Agent) | Автономный веб-агент на ReAct: 24 инструмента, context compaction для слабых моделей, checkpoint/resume и авто-роллбэк, детекция зацикливаний, работа в 16k контексте free-tier модели |
-| 🛡 | [**FakeDetect**](https://github.com/Ilyat9/FakeDetect) | Детектор контрафакта на маркетплейсах через vision-модели: парсинг WB / Ozon / Яндекс Маркет, батч-обработка, агрегация вердиктов нескольких моделей, 178 тестов (113 pytest + 65 Vitest/RTL/MSW), SLO-нагрузочное тестирование на Locust |
-| 🌳 | [**SkilLet**](https://github.com/Ilyat9/SkilLet) | RPG-платформа обучения на графах навыков (DAG): интерактивный канвас на ReactFlow, AI-генератор деревьев по теме (OpenAI-совместимый API) с фильтрацией циклов, Next.js 15 / React 19 / TypeScript strict, Prisma + PostgreSQL · [живое демо](https://skil-let.vercel.app) |
+</details>
 
 <br/>
 
-## 🛠 Стек
+## Опыт
 
-<table>
-<tr>
-<td valign="top" width="50%">
+**Младший разработчик · консалтинговое агентство** (корпоративная разведка, due diligence)
+март 2026 — декабрь 2026 · 224 коммита · команда 3+
 
-**ML / NLP**
+Внутренняя OSINT-платформа для проверки контрагентов: веб-приложение, Telegram и email-боты, на выходе структурированный отчёт. Продукт под NDA, поэтому только классы задач.
 
-<table><tr><td>
+- Многостадийный LLM-конвейер: fallback-цепочка моделей, промпты в отдельном слое, настраиваемые лимиты на стоимость и глубину.
+- Асинхронный оркестратор: десятки независимых проверок параллельно, устойчивость к сбоям внешних интеграций, контейнеризованный деплой модулей.
+- С нуля: модуль сетевой разведки с контролем параллелизма и приоритизацией источников.
+- С нуля: оценка связанности ресурсов по независимым признакам со скорингом уверенности. Нашёл и убрал источники ложных срабатываний в проде.
+- Генератор отчётов: новый формат вывода и почти полностью переписанный визуальный слой. Адаптив, единая дизайн-система, интерактив без JS, экспорт в офисные форматы, 100+ e2e-тестов.
+- Рефакторинг монолитов на независимые компоненты, закрытие утечек в логи, замена ложных детекторов.
 
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/> <img src="https://img.shields.io/badge/sentence--transformers-FF6F00?style=flat-square&logo=huggingface&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square"/> <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black"/><br/>
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-
-</td></tr></table>
-
-<br/>
-
-**Infra & Quality**
-
-<table><tr><td>
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/> <img src="https://img.shields.io/badge/ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black"/>
-
-</td></tr></table>
-
-</td>
-<td valign="top" width="50%">
-
-**Backend**
-
-<table><tr><td>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white"/> <img src="https://img.shields.io/badge/Alembic-6BA81E?style=flat-square"/>
-
-</td></tr></table>
+Ещё два внутренних инструмента, доведённых до пользователей (репозитории закрытые): standalone-версия поискового движка с прогрессом в реальном времени и историей запусков; desktop GUI-конвертер отчётов в таблицы с drag-and-drop, пакетной обработкой и сборками под основные ОС.
 
 <br/>
 
-**LLM**
+## Стек
 
-<table><tr><td>
+<div align="center">
+<img src="assets/hotbar.svg" width="840" alt="python, pytorch, fastapi, postgres, docker, redis, ollama, playwright, pytest"/>
+</div>
 
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-
-</td></tr></table>
-
-</td>
-</tr>
-</table>
+Ещё в ходу: scikit-learn, sentence-transformers, lightgbm, catboost, pgvector, pandas, numpy, sqlalchemy, alembic, pydantic, celery, GitHub Actions, Prometheus, Grafana, ruff, mypy, Gemini, Claude API, GigaChat.
 
 <br/>
 
-## ✅ Как я работаю
+## Другие проекты
 
-- **Число важнее демо.** У каждого ML-компонента есть бейзлайн, ablation и доверительный интервал. Если выигрыш лежит внутри шума — я так и пишу, а не выношу его в заголовок.
-- **Ошибки разбираю письменно.** В ML-проектах есть failure analysis: кейс, причина, что сделано, что осталось.
-- **Docker-first.** Основные проекты поднимаются одной командой — без «у меня локально работало».
+| | |
+|---|---|
+| [**Fortress-api**](https://github.com/Ilyat9/Fortress-api) | FastAPI со слоями API → Service → Repository, PostgreSQL + Redis, OpenTelemetry + Jaeger, Prometheus + Grafana, `mypy --strict` в CI |
+| [**CogniWeb_Agent**](https://github.com/Ilyat9/CogniWeb_Agent) | ReAct веб-агент: 24 инструмента, context compaction для слабых моделей, checkpoint/resume с авто-роллбэком, детекция зацикливаний, работает в 16k контексте free-tier модели |
+| [**FakeDetect**](https://github.com/Ilyat9/FakeDetect) | Детектор контрафакта на маркетплейсах через vision-модели: парсинг WB / Ozon / Яндекс Маркет, агрегация вердиктов нескольких моделей, 178 тестов, нагрузка на Locust с SLO |
+| [**SkilLet**](https://github.com/Ilyat9/SkilLet) · [demo](https://skil-let.vercel.app) | Обучающая RPG на графах навыков (DAG): ReactFlow-канвас, AI-генератор деревьев с фильтрацией циклов, Next.js 15 / React 19 / strict TS, Prisma + PostgreSQL |
+
+<br/>
+
+## Вне кода
+
+Электрогитара и Vox amPlug по вечерам. Цифровая иллюстрация на планшете. Стихи и книга «Они снова не понимают». Свой Minecraft-сервер с кастомными квестами для друзей и кооп до утра. Комната на рендере выше собрана из всего этого.
+
+<br/>
+
+## Как я работаю
+
+1. У каждого ML-компонента есть бейзлайн и ablation. Если выигрыш внутри шума, так и пишу.
+2. Ошибки разбираю письменно: кейс, причина, фикс, что осталось.
+3. `docker compose up` должен поднимать проект. Не поднялось — баг.
 
 <br/>
 
 <div align="center">
 
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=Ilyat9&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Ilyat9&layout=compact&theme=radical&hide_border=true" height="165"/>
+<img src="https://raw.githubusercontent.com/Ilyat9/Ilyat9/output/snake.svg" alt="contribution snake" width="100%"/>
 
-<br/><br/>
+<br/>
 
-[Telegram](https://t.me/NeIlyat9) · [afrom205@gmail.com](mailto:afrom205@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:0F2027&height=100&section=footer"/>
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=Ilyat9&show_icons=true&hide_border=false&count_private=true&bg_color=0b1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&border_color=1f2a35" height="165"/>
+<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Ilyat9&layout=compact&hide_border=false&bg_color=0b1117&title_color=39d353&text_color=c9d1d9&border_color=1f2a35" height="165"/>
 
 </div>

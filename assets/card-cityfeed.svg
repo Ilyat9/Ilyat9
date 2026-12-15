@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220" role="img" aria-label="cityfeed">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.sweep{animation:sw 7s linear infinite;animation-delay:0s}
+@keyframes sw{from{transform:translateY(-40px)}to{transform:translateY(260px)}}
+.glow{animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{stroke-opacity:.4}50%{stroke-opacity:1}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="cl"><rect width="420" height="220" rx="10"/></clipPath>
+<linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39d353" stop-opacity="0"/><stop offset=".5" stop-color="#39d353" stop-opacity=".12"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="420" height="220" rx="10" fill="#0b1117"/>
+<path d="M0 28V10A10 10 0 0 1 10 0H410A10 10 0 0 1 420 10V28Z" fill="#121a22"/>
+
+<text x="22" y="18" font-size="12" fill="#8b9bab">cityfeed</text>
+<g clip-path="url(#cl)"><rect class="sweep" x="0" y="0" width="420" height="40" fill="url(#sg)"/></g>
+<text x="22" y="54" font-size="11" letter-spacing="2" fill="#39d353">NDCG@5</text>
+<text x="20" y="108" font-size="56" font-weight="700" fill="#39d353" filter="url(#glow)">0.611</text>
+<text x="236" y="76" font-size="12" fill="#8b9bab">эвристика  0.521</text><text x="236" y="96" font-size="12" fill="#8b9bab">random     0.390</text>
+<text x="22" y="142" font-size="12.5" fill="#c9d1d9">Персональная лента новостей в Telegram</text>
+<text x="22" y="162" font-size="11.5" fill="#8b9bab">dedup -&gt; cluster -&gt; rank -&gt; summarize<tspan class="cur" fill="#39d353">_</tspan></text>
+<line x1="22" y1="178" x2="398" y2="178" stroke="#1f2a35"/>
+<text x="22" y="200" font-size="11" fill="#39d353" fill-opacity=".9">scikit-learn · hdbscan · ollama · sqlite</text>
+<rect class="glow" x="0.75" y="0.75" width="418.5" height="218.5" rx="10" fill="none" stroke="#39d353" stroke-width="1.5"/>
+</svg>

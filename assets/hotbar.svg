@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" width="840" height="150" role="img" aria-label="Inventory">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="840" height="150" rx="8" fill="#0b1117"/>
+<text x="420" y="30" text-anchor="middle" font-size="15" fill="#ffffff" opacity="0">Python<animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" keyTimes="0;0.0000;0.1111;1" values="0;1;0;0"/></text><text x="420" y="30" text-anchor="middle" font-size="15" fill="#ffffff" opacity="0">PyTorch<animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" keyTimes="0;0.1111;0.2222;1" values="0;1;0;0"/></text><text x="420" y="30" text-anchor="middle" font-size="15" fill="#ffffff" opacity="0">FastAPI<animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" keyTimes="0;0.2222;0.3333;1" values="0;1;0;0"/></text><text x="420" y="30" text-anchor="middle" font-size="15" fill="#ffffff" opacity="0">PostgreSQL<animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" keyTimes="0;0.3333;0.4444;1" values="0;1;0;0"/></text><text x="420" y="30" text-anchor="middle" font-size="15" fill="#ffffff" opacity="0">Docker<animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" keyTimes="0;0.4444;0.5556;1" values="0;1;0;0"/></text><text x="420" y="30" text-anchor="middle" font-size="15" fill="#ffffff" opacity="0">Redis<animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" keyTimes="0;0.5556;0.6667;1" values="0;1;0;0"/></text><text x="420" y="30" text-anchor="middle" font-size="15" fill="#ffffff" opacity="0">Ollama<animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" keyTimes="0;0.6667;0.7778;1" values="0;1;0;0"/></text><text x="420" y="30" text-anchor="middle" font-size="15" fill="#ffffff" opacity="0">Playwright<animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" keyTimes="0;0.7778;0.8889;1" values="0;1;0;0"/></text><text x="420" y="30" text-anchor="middle" font-size="15" fill="#ffffff" opacity="0">pytest<animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" keyTimes="0;0.8889;1.0000;1" values="0;1;0;0"/></text>
+<g transform="translate(100,48)">
+<rect width="64" height="64" fill="#1b1b1b"/>
+<path d="M0 64V0H64V3H3V64Z" fill="#5c5c5c"/>
+<path d="M64 0V64H0V61H61V0Z" fill="#0a0a0a"/>
+<rect x="14" y="14" width="36" height="36" rx="5" fill="#ffd343"/>
+<text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Py</text>
+<text x="32" y="80" text-anchor="middle" font-size="9.5" fill="#8b9bab">python</text>
+</g><g transform="translate(172,48)">
+<rect width="64" height="64" fill="#1b1b1b"/>
+<path d="M0 64V0H64V3H3V64Z" fill="#5c5c5c"/>
+<path d="M64 0V64H0V61H61V0Z" fill="#0a0a0a"/>
+<rect x="14" y="14" width="36" height="36" rx="5" fill="#ee4c2c"/>
+<text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Pt</text>
+<text x="32" y="80" text-anchor="middle" font-size="9.5" fill="#8b9bab">pytorch</text>
+</g><g transform="translate(244,48)">
+<rect width="64" height="64" fill="#1b1b1b"/>
+<path d="M0 64V0H64V3H3V64Z" fill="#5c5c5c"/>
+<path d="M64 0V64H0V61H61V0Z" fill="#0a0a0a"/>
+<rect x="14" y="14" width="36" height="36" rx="5" fill="#05998b"/>
+<text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Fa</text>
+<text x="32" y="80" text-anchor="middle" font-size="9.5" fill="#8b9bab">fastapi</text>
+</g><g transform="translate(316,48)">
+<rect width="64" height="64" fill="#1b1b1b"/>
+<path d="M0 64V0H64V3H3V64Z" fill="#5c5c5c"/>
+<path d="M64 0V64H0V61H61V0Z" fill="#0a0a0a"/>
+<rect x="14" y="14" width="36" height="36" rx="5" fill="#336791"/>
+<text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Pg</text>
+<text x="32" y="80" text-anchor="middle" font-size="9.5" fill="#8b9bab">postgres</text>
+</g><g transform="translate(388,48)">
+<rect width="64" height="64" fill="#1b1b1b"/>
+<path d="M0 64V0H64V3H3V64Z" fill="#5c5c5c"/>
+<path d="M64 0V64H0V61H61V0Z" fill="#0a0a0a"/>
+<rect x="14" y="14" width="36" height="36" rx="5" fill="#2496ed"/>
+<text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Dk</text>
+<text x="32" y="80" text-anchor="middle" font-size="9.5" fill="#8b9bab">docker</text>
+</g><g transform="translate(460,48)">
+<rect width="64" height="64" fill="#1b1b1b"/>
+<path d="M0 64V0H64V3H3V64Z" fill="#5c5c5c"/>
+<path d="M64 0V64H0V61H61V0Z" fill="#0a0a0a"/>
+<rect x="14" y="14" width="36" height="36" rx="5" fill="#dc382d"/>
+<text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Rd</text>
+<text x="32" y="80" text-anchor="middle" font-size="9.5" fill="#8b9bab">redis</text>
+</g><g transform="translate(532,48)">
+<rect width="64" height="64" fill="#1b1b1b"/>
+<path d="M0 64V0H64V3H3V64Z" fill="#5c5c5c"/>
+<path d="M64 0V64H0V61H61V0Z" fill="#0a0a0a"/>
+<rect x="14" y="14" width="36" height="36" rx="5" fill="#e6e6e6"/>
+<text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Ol</text>
+<text x="32" y="80" text-anchor="middle" font-size="9.5" fill="#8b9bab">ollama</text>
+</g><g transform="translate(604,48)">
+<rect width="64" height="64" fill="#1b1b1b"/>
+<path d="M0 64V0H64V3H3V64Z" fill="#5c5c5c"/>
+<path d="M64 0V64H0V61H61V0Z" fill="#0a0a0a"/>
+<rect x="14" y="14" width="36" height="36" rx="5" fill="#2ead33"/>
+<text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Pw</text>
+<text x="32" y="80" text-anchor="middle" font-size="9.5" fill="#8b9bab">playwright</text>
+</g><g transform="translate(676,48)">
+<rect width="64" height="64" fill="#1b1b1b"/>
+<path d="M0 64V0H64V3H3V64Z" fill="#5c5c5c"/>
+<path d="M64 0V64H0V61H61V0Z" fill="#0a0a0a"/>
+<rect x="14" y="14" width="36" height="36" rx="5" fill="#0a9edc"/>
+<text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">pt</text>
+<text x="32" y="80" text-anchor="middle" font-size="9.5" fill="#8b9bab">pytest</text>
+</g>
+<rect y="44" width="72" height="72" fill="none" stroke="#ffffff" stroke-width="3"><animate attributeName="x" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="96;168;240;312;384;456;528;600;672"/></rect>
+</svg>
